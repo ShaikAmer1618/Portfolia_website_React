@@ -1,0 +1,50 @@
+.blog-heading{
+    width: 62px;
+height: 60px;
+font-family: Heebo;
+font-weight: 700;
+font-size: 30px;
+padding-top: 22px;
+padding-bottom: 22px;
+}
+
+.blog-container{
+    
+}
+.blog-description-heading{
+width: 312px;
+height: 38px;
+font-family: Heebo;
+font-weight: 500;
+font-size: 26px;
+color: #21243D;
+}
+.blog-date{
+width: 89px;
+height: 24px;
+font-family: Heebo;
+font-weight: 400;
+font-size: 16px;
+color: #21243D;
+padding-right: 12px;
+
+}
+.blog-niche{
+width: 146px;
+height: 24px;
+font-family: Heebo;
+font-weight: 400;
+font-size: 16px;
+color: #8695A4;
+padding-left: 12px;
+}
+
+.blog-description-para{
+height: 96px;
+font-family: Heebo;
+font-weight: 400;
+font-size: 16px;
+color: #21243D;
+padding-top: 22px;
+}
+

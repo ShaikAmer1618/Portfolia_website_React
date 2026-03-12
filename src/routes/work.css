@@ -1,0 +1,43 @@
+/*Works PAGE*/
+.work-heading{
+height: 80px;
+font-family: Heebo;
+font-weight: 700;
+font-size: 30px;
+color: #21243D;
+padding: 12px;
+
+}
+.work-date{
+    width: 62px;
+height: 25px;
+border-radius: 16px;
+background-color: #FF7C7C;
+color: white;
+padding: 4px;
+margin: 12px;
+}
+.work-designation{
+    width: 262px;
+height: 52px;
+font-family: Heebo;
+font-weight: 400;
+font-size: 18px;
+color: #21243D;
+
+}
+.work-para{
+    width: 339px;
+height: 96px;
+font-family: Heebo;
+font-weight: 400;
+font-size: 16px;
+
+color: #000000;
+padding: 12px;
+
+}
+.work-image{
+    width: 100%;
+    padding: 12px;
+}

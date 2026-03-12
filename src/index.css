@@ -1,0 +1,107 @@
+.home-container{
+height: 100vh;
+}
+
+
+.introduction-section{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    min-height: 80vh;
+}
+
+
+.name-heading{
+
+font-family: Heebo;
+font-weight: 700;
+font-size: 44px;
+
+}
+.description{
+
+font-family: Heebo;
+font-weight: 400;
+font-size: 16px;
+color: #21243D;
+
+}
+.download-button{
+    width: 208px;
+height: 47px;
+color: white;
+border-radius: 2px;
+border-width: 0px;
+background-color: #FF6464;
+
+}
+.profile-pic{
+   width: 80%;;
+}
+.profile-pic-2{
+   width: 60%;;
+   margin-left: 24px;
+}
+
+
+/*Recent-posts-section*/ 
+.recent-posts-section{
+     background-color: #EDF7FA;
+     padding-bottom: 24px;
+
+}
+
+
+.recent-posts-heading-section{ 
+font-family: Heebo;
+font-size: 30px;
+font-weight: bold;
+color: #21243D;
+text-align: center;
+padding: 12px;
+}
+.recent-posts-link-section-MD{ 
+font-family: Heebo;
+font-size: 20px;
+font-weight: bold;
+color: #00A8CC;
+}
+.recent-posts-card-container{
+    
+height: 595px;
+border-radius: 4px;
+box-shadow: 0px 4px 10px 0px #BBE1FA40;
+background-color: white;
+padding: 24px;
+margin-bottom: 24px;
+}
+/*Feature-section*/
+
+.featured-para{
+height: 60px;
+font-family: Heebo;
+font-weight: 400;
+font-size: 24px;
+color: #21243D;
+padding: 12px;
+
+}
+.media-image{
+width: 30px;
+height: 30px;
+text-align: center;
+margin: 20px;
+}
+.para-icons{   
+
+height: 21px;
+font-family: Heebo;
+font-weight: 400;
+font-size: 14px;
+text-align: center;
+color: #21243D;
+
+}
+
+
+/*BLOG*/
